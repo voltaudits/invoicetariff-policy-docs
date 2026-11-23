@@ -1,6 +1,6 @@
 # Section 301 Tariffs on China: Lists, Rates & Exclusions
 
-> As of **2026-11-16**. Tariff policy changes frequently — see the [Tariff Radar (change log + email alerts)](https://invoicetariff.com/en/radar) for the latest.
+> As of **2026-11-23**. Tariff policy changes frequently — see the [Tariff Radar (change log + email alerts)](https://invoicetariff.com/en/radar) for the latest.
 > 其他语言：[中文](../zh/04-section-301-china.md)
 
 ## What Section 301 is

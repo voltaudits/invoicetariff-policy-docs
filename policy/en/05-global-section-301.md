@@ -1,13 +1,13 @@
 # The Global Section 301 Program (Effective 2026-07-24): Country Tiers
 
-> As of **2026-11-23**. Tariff policy changes frequently — see the [Tariff Radar (change log + email alerts)](https://invoicetariff.com/en/radar) for the latest.
+> As of **2026-11-30**. Tariff policy changes frequently — see the [Tariff Radar (change log + email alerts)](https://invoicetariff.com/en/radar) for the latest.
 > 其他语言：[中文](../zh/05-global-section-301.md)
 
 ## What this new program is
 
 Under **FR 2026-15181 (91 FR 47318)**, USTR established a *separate* Section 301 program based on **forced-labor findings**, effective **2026-07-24** (goods loaded before that date kept prior treatment through 2026-07-28). It is not an amendment to the China 301 — it is a **global, tiered regime covering roughly 60 economies**, reported at entry through Chapter 99 like any other 301 layer.
 
-Note: the program **is under litigation** — a consolidated challenge by 25 state attorneys general (*Oregon et al. v. Trump*, filed 2026-08-03) and by several businesses is pending at the Court of International Trade (CIT) as the *In re Section 301 Forced Labor Cases*: **oral argument was held on 2026-09-30** and supplemental briefing closed **2026-10-16**; no ruling has issued as of 2026-11-23. Challengers argue the program is forced-labor relief in name only — a way to keep the Supreme Court-struck IEEPA global tariffs alive through Section 301. **CBP is collecting the duty in the meantime**, so plan cash flow on the assumption it applies — if it is later struck down, refunds along the IEEPA precedent become possible (see the [IEEPA refund guide](03-ieepa-tariffs-and-refunds.md)).
+Note: the program **is under litigation** — a consolidated challenge by 25 state attorneys general (*Oregon et al. v. Trump*, filed 2026-08-03) and by several businesses is pending at the Court of International Trade (CIT) as the *In re Section 301 Forced Labor Cases*: **oral argument was held on 2026-09-30** and supplemental briefing closed **2026-10-16**; no ruling has issued as of 2026-11-30. Challengers argue the program is forced-labor relief in name only — a way to keep the Supreme Court-struck IEEPA global tariffs alive through Section 301. **CBP is collecting the duty in the meantime**, so plan cash flow on the assumption it applies — if it is later struck down, refunds along the IEEPA precedent become possible (see the [IEEPA refund guide](03-ieepa-tariffs-and-refunds.md)).
 
 ## The country tiers
 
@@ -23,6 +23,17 @@ Three things matter most for your supply chain:
 - **China = two layers of 301.** Chinese-origin goods pay the legacy China lists (Lists 1–4A) *and* the 12.5% global tier, each on the same customs value. See the [China 301 guide](04-section-301-china.md).
 - **Exemptions.** Goods already covered by a Section 232 order, USMCA-qualifying goods, and products on the program's Annex I/II exemption lists are excluded from the global tier.
 - **Origin sets the tier, not the ship-from port.** "Made in Vietnam" pays the 12.5% tier; the difference vs. China is only the missing Lists 1–4A layer — transshipment does not change origin, and CBP is actively pursuing transshipment cases.
+
+## Country-specific 301 action: Brazil (25% across the board; proposed modification, Nov 2026)
+
+Besides the 12.5% global tier shown above, Brazil is also subject to a *separate, country-specific* Section 301 action (from an investigation of Brazil's acts, policies and practices concerning digital trade and electronic payment services, unfair preferential tariffs, anti-corruption enforcement, IP protection, ethanol market access and illegal deforestation): under the July 20, 2026 notice (91 FR 45516), goods of Brazilian origin pay **25% across all products**, with finished aircraft — 8801.00.00 and 8802.11.01/8802.12.01/8802.20.01/8802.30.01/8802.40.01 — exempt at 0%.
+
+On 2026-11-30, USTR published a **proposed modification** of that action for comment, with a hearing announced (FR 2026-24231, 91 FR 77282; comment period opened 2026-11-27). The proposal has two parts:
+
+- **Sugar: from ad valorem to specific duty.** On 7 sugar lines that enter at the out-of-quota (high-tier) rates — 1701.12.50, 1701.13.50, 1701.14.50, 1701.91.30, 1701.99.50, 1702.90.20, 2106.90.46 — the current 25% ad valorem 301 duty would be replaced by a **specific (per-kilogram) duty**: $0.44/kg for raw cane sugar (1701.13.50/1701.14.50) and $0.60/kg for raw beet sugar and refined sugar on the other 5 lines. Critically, the specific duty would apply **on a nondiscriminatory basis to all origins** (sugar is a fungible commodity, and a Brazil-only duty would be backfilled by third-country supply) — even if your supply chain has no Brazil exposure at all, out-of-quota sugar imports could pick up this new charge; in-quota TRQ entries are untouched.
+- **Finished aircraft: exemption to end.** The same six 8801/8802 headings would move from exempt (0%) to **10%** ad valorem.
+
+All of this is **proposed, not in effect**: requests to appear at the hearing are due by 2026-12-07 and written comments by 2026-12-30 via comments.ustr.gov (dockets USTR-2026-0628/0629), with the hearing on 2027-01-14; whether it lands depends on USTR's follow-up notice after the hearing — the current rules stand until then (Brazil 25%, aircraft exemption unchanged). Progress is logged item by item in the [Tariff Radar](https://invoicetariff.com/en/radar).
 
 ## Worked example: same shirt, two origins
 

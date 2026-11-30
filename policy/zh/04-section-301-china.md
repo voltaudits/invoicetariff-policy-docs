@@ -1,6 +1,6 @@
 # 对华 301 关税：清单、税率与排除
 
-> 信息截至 **2026-11-23**。关税政策时效性强，最新变化请见 [关税雷达（变更日志 + 邮件提醒）](https://invoicetariff.com/zh/radar)。
+> 信息截至 **2026-11-30**。关税政策时效性强，最新变化请见 [关税雷达（变更日志 + 邮件提醒）](https://invoicetariff.com/zh/radar)。
 > Other language: [English](../en/04-section-301-china.md)
 
 ## 301 条款是什么

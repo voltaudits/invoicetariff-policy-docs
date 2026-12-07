@@ -1,6 +1,6 @@
 # Section 301 Tariffs on China: Lists, Rates & Exclusions
 
-> As of **2026-11-30**. Tariff policy changes frequently — see the [Tariff Radar (change log + email alerts)](https://invoicetariff.com/en/radar) for the latest.
+> As of **2026-12-07**. Tariff policy changes frequently — see the [Tariff Radar (change log + email alerts)](https://invoicetariff.com/en/radar) for the latest.
 > 其他语言：[中文](../zh/04-section-301-china.md)
 
 ## What Section 301 is
@@ -36,6 +36,12 @@ Section 301 requires USTR to review the action after four years. The review prod
 
 Under **FR 2026-15181 (91 FR 47318)**, a *separate* Section 301 program built on forced-labor findings took effect on **2026-07-24** (in-transit grace through 2026-07-28). It covers roughly 60 economies and places **China in the 12.5% tier — stacked on the legacy China lists**: Chinese-origin goods pay the List 1–4A rate *and* the 12.5% global tier, each computed on the same customs value. See the [global Section 301 guide](05-global-section-301.md).
 
+## The excess-capacity 301: another proposed layer on China (not in effect)
+
+On 2026-12-03, USTR published the China piece of its fourteen-economy "structural overcapacity in manufacturing" Section 301 series (FR 2026-24549, from 91 FR 78284; dockets USTR-2026-0741/0278): it proposes **up to 20% on all Chinese-origin goods** — 10% on Annex A goods, with Annex B (the "30-For-30" tariff-reduction list) exempt — computed **net of the forced-labor 301 rates** (i.e., credited against the current global tier) and taking into account the 2025-10-30 Kuala Lumpur joint arrangement (Trump–Xi) commitments and the 20% rate. The fallback: if USTR finds the ongoing engagements insufficient, it may instead impose **up to 40%** across the board. Comments and hearing-appearance requests are due by 2027-01-05, hearing 2027-01-25 — **all proposed, nothing in effect**; current rates stand. The full fourteen-economy table is in the [global 301 guide](05-global-section-301.md).
+
+One overlap with Section 232 was closed this week: the Section 232 polysilicon duties took effect **2026-12-04** (Proclamation 11052), and BIS's clarification notice (91 FR 79933, published 2026-12-07 and applied retroactively to entries from 12-04) added the 232 polysilicon headings (9903.45.40–.50) to the **forced-labor 301 exemption list** (claimed via 9903.05.90) — a polysilicon shipment no longer pays both the 232 duty and the global 301 tier.
+
 ## Exclusions: how to check them and how long they last
 
 A **product exclusion** is USTR's waiver of the 301 layer for a specific 8/10-digit code. While an exclusion is valid, that code enters without the China 301 duty it would otherwise carry — but only that layer: MFN, Section 232 and the global 301 tier still apply unless separately exempt.
@@ -63,6 +69,8 @@ Exclusions are claimed at entry via the Chapter 99 reporting line on your custom
 | 2026-10-26 | USTR requests comments on a further two-month suspension of the China maritime 301 action (FR 2026-21755, comments due 10-30) |
 | 2026-11-06 | USTR Greer and Treasury Secretary Bessent hold another videoconference with China's He Lifeng; talks continue |
 | 2026-11-10 | Exclusion extension through 2027-01-09 published (91 FR 72610), seamless with the prior window; the two-month port-fee re-suspension published the same day (91 FR 72608, effective 11-09 through 2027-01-10) |
+| 2026-12-03 | Excess-capacity 301 proposed actions published for fourteen economies (China: up to 20%, fallback up to 40%; comments/appearances 2027-01-05, hearing 2027-01-25 — not in effect) |
+| 2026-12-04 | Section 232 polysilicon duties take effect; BIS clarification (91 FR 79933, published 12-07, retroactive) exempts 232 polysilicon goods from the forced-labor 301 (via 9903.05.90) |
 
 Rates are time-bound — the duty depends on the **entry date, not the order date**. The [Tariff Radar](https://invoicetariff.com/en/radar) logs each change with its Federal Register source and offers email alerts.
 

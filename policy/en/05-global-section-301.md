@@ -1,13 +1,13 @@
 # The Global Section 301 Program (Effective 2026-07-24): Country Tiers
 
-> As of **2026-11-30**. Tariff policy changes frequently — see the [Tariff Radar (change log + email alerts)](https://invoicetariff.com/en/radar) for the latest.
+> As of **2026-12-07**. Tariff policy changes frequently — see the [Tariff Radar (change log + email alerts)](https://invoicetariff.com/en/radar) for the latest.
 > 其他语言：[中文](../zh/05-global-section-301.md)
 
 ## What this new program is
 
 Under **FR 2026-15181 (91 FR 47318)**, USTR established a *separate* Section 301 program based on **forced-labor findings**, effective **2026-07-24** (goods loaded before that date kept prior treatment through 2026-07-28). It is not an amendment to the China 301 — it is a **global, tiered regime covering roughly 60 economies**, reported at entry through Chapter 99 like any other 301 layer.
 
-Note: the program **is under litigation** — a consolidated challenge by 25 state attorneys general (*Oregon et al. v. Trump*, filed 2026-08-03) and by several businesses is pending at the Court of International Trade (CIT) as the *In re Section 301 Forced Labor Cases*: **oral argument was held on 2026-09-30** and supplemental briefing closed **2026-10-16**; no ruling has issued as of 2026-11-30. Challengers argue the program is forced-labor relief in name only — a way to keep the Supreme Court-struck IEEPA global tariffs alive through Section 301. **CBP is collecting the duty in the meantime**, so plan cash flow on the assumption it applies — if it is later struck down, refunds along the IEEPA precedent become possible (see the [IEEPA refund guide](03-ieepa-tariffs-and-refunds.md)).
+Note: the program **is under litigation** — a consolidated challenge by 25 state attorneys general (*Oregon et al. v. Trump*, filed 2026-08-03) and by several businesses is pending at the Court of International Trade (CIT) as the *In re Section 301 Forced Labor Cases*: **oral argument was held on 2026-09-30** and supplemental briefing closed **2026-10-16**; no ruling has issued as of 2026-12-07. Challengers argue the program is forced-labor relief in name only — a way to keep the Supreme Court-struck IEEPA global tariffs alive through Section 301. **CBP is collecting the duty in the meantime**, so plan cash flow on the assumption it applies — if it is later struck down, refunds along the IEEPA precedent become possible (see the [IEEPA refund guide](03-ieepa-tariffs-and-refunds.md)).
 
 ## The country tiers
 
@@ -34,6 +34,24 @@ On 2026-11-30, USTR published a **proposed modification** of that action for com
 - **Finished aircraft: exemption to end.** The same six 8801/8802 headings would move from exempt (0%) to **10%** ad valorem.
 
 All of this is **proposed, not in effect**: requests to appear at the hearing are due by 2026-12-07 and written comments by 2026-12-30 via comments.ustr.gov (dockets USTR-2026-0628/0629), with the hearing on 2027-01-14; whether it lands depends on USTR's follow-up notice after the hearing — the current rules stand until then (Brazil 25%, aircraft exemption unchanged). Progress is logged item by item in the [Tariff Radar](https://invoicetariff.com/en/radar).
+
+## Country-specific 301 actions: the excess-capacity program (14 economies, proposed 2026-12-03)
+
+Alongside Brazil, USTR is running a set of country-specific 301 actions spanning **14 economies**: the "structural overcapacity in manufacturing" investigations (self-initiated 2026-03-11, 91 FR 12886) reached §301(b) determinations on **2026-11-25** against 14 economies (Mexico and Norway are not yet determined), and on **2026-12-03** the Federal Register carried **14 proposed-action notices at once** (FR 2026-24542–24559, 91 FR 78178–79456), opened for comment — **all proposed, none in effect**; current rules stand:
+
+| Economy | Proposed additional duty | Fallback tier (if engagements fall short) |
+|---|---|---|
+| China | up to 20% — Annex A goods 10%, Annex B ("30-For-30") list exempt | up to 40% |
+| Vietnam | up to 35% | under a reciprocal trade agreement, 20% under consideration |
+| India | up to 25% (17% under a reciprocal trade agreement, no fallback tier) | — |
+| Singapore | up to 20% | product-by-product 10% under a reciprocal trade agreement |
+| Thailand / Cambodia / Indonesia / Malaysia | up to 18% | up to 25% |
+| Bangladesh | up to 18% | up to 20% |
+| Taiwan | up to 15% | up to 25% |
+| South Korea | up to 15% | up to 25% |
+| Japan / Switzerland / EU | 15% | up to 20% |
+
+Two reading notes. **"Net of"** = the proposed duty is computed after crediting rates already collected under the noted programs — EU/Japan/South Korea/Switzerland/Taiwan are net of MFN and current 301 duties; the other economies are net of current 301; China is net of the forced-labor 301 rates (i.e., this article's global tier). **The EU proposal** dovetails with the U.S.–EU framework agreement and EU regulations and is set to **terminate on 2028-12-01**. Written comments and hearing-appearance requests are due by **2027-01-05** via comments.ustr.gov (dockets USTR-2026-0741 et al.), with the hearing on **2027-01-25**; final rates and effective dates will come in follow-up notices after the hearing — until then each economy keeps paying the current tiers in "The country tiers" above. Progress is logged item by item in the [Tariff Radar](https://invoicetariff.com/en/radar).
 
 ## Worked example: same shirt, two origins
 
